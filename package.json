@@ -1,0 +1,19 @@
+{
+  "name": "gandharva-desktop",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "frontend:dev": "npm --prefix frontend run dev",
+    "frontend:build": "npm --prefix frontend run build",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build",
+    "tauri:build:mac": "tauri build --target universal-apple-darwin",
+    "tauri:build:win": "tauri build --target x86_64-pc-windows-msvc",
+    "tauri:build:linux": "tauri build --target x86_64-unknown-linux-gnu",
+    "release:sign-mac": "codesign --deep --force --verify --verbose --sign \"${APPLE_SIGNING_IDENTITY}\" src-tauri/target/release/bundle/macos/Gandharva.app",
+    "release:notarize-mac": "xcrun notarytool submit src-tauri/target/release/bundle/dmg/*.dmg --keychain-profile gandharva-notarize --wait"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.1.0"
+  }
+}

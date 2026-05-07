@@ -1,0 +1,26 @@
+# Node
+node_modules/
+frontend/node_modules/
+
+# Build outputs
+frontend/dist/
+frontend/.vite/
+src-tauri/target/
+
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+
+# Local runtime data
+models/**
+!models/.gitkeep
+projects/**
+!projects/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

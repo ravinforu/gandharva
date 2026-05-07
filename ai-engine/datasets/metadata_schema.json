@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GandharvaDatasetItem",
+  "type": "object",
+  "required": ["title", "artist", "genre", "license", "usage_rights"],
+  "properties": {
+    "title": { "type": "string" },
+    "composer": { "type": "string" },
+    "artist": { "type": "string" },
+    "raga": { "type": "string" },
+    "tala": { "type": "string" },
+    "genre": { "type": "string" },
+    "language": { "type": "string" },
+    "tempo": { "type": "number" },
+    "instruments": { "type": "array", "items": { "type": "string" } },
+    "license": { "type": "string" },
+    "source": { "type": "string" },
+    "usage_rights": { "type": "string" },
+    "notes": { "type": "string" }
+  }
+}

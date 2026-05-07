@@ -1,0 +1,7 @@
+{
+  "telemetry_opt_in": false,
+  "preferred_compute_mode": "cpu",
+  "model_path": "/Users/ravichandrannagarajan/personal-projects/Gandharva/models",
+  "allow_network_for_metadata": true,
+  "privacy_notice_acknowledged": false
+}
